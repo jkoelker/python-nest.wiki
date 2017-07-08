@@ -1,0 +1,1 @@
+For pypi releasing we just have to push to the `deploy-test` branch to get it on https://testpypi.python.org/pypi then to `deploy` to get it on pypi proper.
