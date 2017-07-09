@@ -3,7 +3,7 @@ The python-nest command-line tool, `nest` can be executed and set up to talk to 
 1. Using the arguments --client-id and --client-secret (including your credentials from your Nest™ Developer Account.
 1. Using a properly formatted configuration file.
 
-Currently, you must continue to use either option to communicate with the API when calling the tool.  There may be future effort to remove the requirement once the token_cache has been generated.
+Once you have generated a token_cache file (this is created automatically with either method), you can remove the config file or cease using the --client-id and --client-secret arguments.
 
 ## Configuration File
 The configuration file is relatively straight forward, it should be formatted as follows.
